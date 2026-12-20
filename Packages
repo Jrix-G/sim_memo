@@ -1,0 +1,18 @@
+Package: sim-memo
+Version: 1.0.0
+Architecture: amd64
+Maintainer: Jrix-G <64320121+Jrix-G@users.noreply.github.com>
+Depends: gcc, libc6-dev, libc6 (>= 2.34), libx11-6
+Filename: ./sim-memo_1.0.0_amd64.deb
+Size: 66614
+MD5sum: 00c737048c647205afcf5dcbccfa868f
+SHA1: 22557bc8435dce915ce3d2dea98407e7dd9fff8c
+SHA256: 61725e38ef36d58e1d47ab54a16443c4004659e3e751ec9364df20aed0183074
+Section: devel
+Priority: optional
+Homepage: https://github.com/Jrix-G/sim_memo
+Description: visualise la memoire d'un programme C pendant qu'il tourne
+ Ouvre une fenetre montrant la pile, le tas et les variables globales,
+ case par case, a chaque lecture et ecriture. Signale les debordements
+ du tas, les doubles free et les fuites.
+

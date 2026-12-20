@@ -1,0 +1,35 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Date: Sun, 20 Dec 2026 17:05:37 +0000
+Label: sim-memo
+Origin: sim-memo
+MD5Sum:
+ 633996e3d0c66510d14800f7410d9bfd              711 Packages
+ 4030094e41ea60d42b4ba49efaf9ffed              502 Packages.gz
+SHA1:
+ 236ba15f7cfdd38f794e7c95596ef4d969d9f017              711 Packages
+ 0d1492d3759cdd0f441f89c574d359cdb0d3134d              502 Packages.gz
+SHA256:
+ fc4c21f6481838563435936748dcf46f67d04faf482f5512998856f3db499299              711 Packages
+ a3962ee7116823780eeb605215a31291f6427430e79f3ca8a3f4d38e889ff2e2              502 Packages.gz
+SHA512:
+ b5bccf5754ab8bbe260d822510188e0a0c1d87d1d03ad9594442b93fa52a3c3b435e75f00dcbd2552388ccb75df669fd641f6979614e7a5cf011ee2d7c6f6c99              711 Packages
+ e010f79885c6a1e84b5055ef0eb1f7ca350b0b08064b0328613e34eb8d8b8e12d6bffc754ad8440eb473a101e3ac23946e31de9533f221e765f7f948d39d817f              502 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEYNAupJWoPuK4eyzcbkrfqMhxFJQFAmsoCuEACgkQbkrfqMhx
+FJQflBAApNdVOa+gYFRdXAcuYrw7nrbDG6UTuk9wVl5nQKRVxrsqy8yVfRZtQ2j5
+eKREgGjRvQYn2Z5cQsdLifgNHQXyN/7bZ4gc1WMLf/67vMiUneyABQIkzWPFdwrH
+0hzvn47Htqh/p0j145e/+zXVpkOx9rNb6uYucDkCZ28uOEMoXGj3Wsa11jGgWa7+
+ruSEOld8nh4NGSp+QH1MQ9lL3Y1Jfu9WpkAuVom/wdMJrLOyOfE6d7KwzxKkOutM
+85GoG20G12zrH+prsS7ve0IFeJNcR+b7fYW9rXpbWTWMDq3z+s/8L+vvbaPRE+4t
+BGnXs7F4Li06OyaBY0HZi0fwICxGFRwIrffzAeexenETsoWXrlXGpgSmWSMZQO58
+tmjFWMHZAJrrA4tLQqV41nSiLn/wPWubspeus0JLr6IhobQ2A2xU3hz/btrT+obx
+iuDZoZC7w+kU8RXkQRhIb8rci7ZQLNUzpWoZsZQa2Rd4iR6oq4tXOWt49xkF/ZlH
+ZrPcsNYDaZk6jlNbpjKyf+5OEMgCtIHN+Lp4NTsDxY8zTYZZ1NeQiVE90JT8N1iV
+J8sa5yvMytOVDaI8paTT197i7rG6qY6YaEDBiEaTinIZdEPKBGCYGmlumPHWet5D
+7gUHomUnVLY0e6/6/dWX6mNX5Mdm+++G5PYgGMUbx0vqeEAaZf8=
+=kCmD
+-----END PGP SIGNATURE-----
