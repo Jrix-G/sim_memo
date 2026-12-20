@@ -1,13 +1,13 @@
 Package: sim-memo
-Version: 1.0.0
+Version: 1.0.1
 Architecture: amd64
 Maintainer: Jrix-G <64320121+Jrix-G@users.noreply.github.com>
 Depends: gcc, libc6-dev, libc6 (>= 2.34), libx11-6
-Filename: ./sim-memo_1.0.0_amd64.deb
-Size: 66614
-MD5sum: 00c737048c647205afcf5dcbccfa868f
-SHA1: 22557bc8435dce915ce3d2dea98407e7dd9fff8c
-SHA256: 61725e38ef36d58e1d47ab54a16443c4004659e3e751ec9364df20aed0183074
+Filename: ./sim-memo_1.0.1_amd64.deb
+Size: 66482
+MD5sum: ec03a9beb98546e13386c083f313f8ae
+SHA1: 6132d8e3ddf0ea8ee5f65a625f7e285333c9cb31
+SHA256: 210bd28258540ca15f91630f614861b3daf4663d39b222c7b16f01a178cc8af4
 Section: devel
 Priority: optional
 Homepage: https://github.com/Jrix-G/sim_memo
