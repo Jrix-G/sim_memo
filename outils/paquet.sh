@@ -6,6 +6,8 @@ rm -rf "$R"; mkdir -p "$R/DEBIAN"
 make -s install DESTDIR="$R" PREFIX=/usr
 strip "$R/usr/bin/sim_memo"
 cat LICENSE LICENSE-DejaVu > "$D/copyright"
+# runtime.o est lie chez l'utilisateur : pas de symbole propre aux glibc recentes.
+if nm -u build/runtime.o | grep isoc23; then echo "runtime.o exige la glibc 2.38" >&2; exit 1; fi
 # Version minimale de la glibc reellement exigee par le binaire.
 GLIBC=$(objdump -T "$R/usr/bin/sim_memo" | grep -o 'GLIBC_[0-9.]*' | sed 's/GLIBC_//' | sort -Vu | tail -1)
 cat > "$R/DEBIAN/control" <<C

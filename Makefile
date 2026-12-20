@@ -1,4 +1,4 @@
-VERSION = 1.0.0
+VERSION = 1.0.1
 PREFIX  = /usr/local
 CC      = gcc
 CFLAGS  = -O2 -g -Wall -Wextra -std=gnu11

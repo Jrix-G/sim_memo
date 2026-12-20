@@ -179,7 +179,8 @@ __attribute__((constructor(101))) static void debut(void) {
     static char tampon_out[BUFSIZ], tampon_in[BUFSIZ], pile_secours[65536];
     const char *s = getenv(ENV_FD);
     if (!s) return;
-    int fd = atoi(s);
+    int fd = 0;                 /* pas d'atoi : il exigerait la glibc 2.38 */
+    while (*s) fd = fd * 10 + (*s++ - '0');
     Shared *m = mmap(NULL, sizeof *m, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     close(fd);
     unsetenv(ENV_FD);
